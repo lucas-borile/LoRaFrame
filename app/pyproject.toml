@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-image-sender"
+version = "0.1.0"
+description = "Transfere imagens por duas pontes USB-LoRa Heltec V3"
+requires-python = ">=3.10"
+dependencies = [
+  "Pillow>=10.0,<13",
+  "pyserial>=3.5,<4",
+  "bleak>=1.1,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+lora-img = "lora_image_sender.cli:main"
+lora-img-desktop = "lora_image_sender.desktop:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

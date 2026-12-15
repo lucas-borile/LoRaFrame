@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+.pio/
+__pycache__/
+*.py[cod]
+.venv/
+.test-venv/
+venv/
+dist/
+build/
+*.egg-info/
+received/
+
